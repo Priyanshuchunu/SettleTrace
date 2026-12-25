@@ -1,0 +1,8 @@
+data/
+__pycache__/
+*.db
+*.zip
+.git/
+.venv/
+.env
+docs/

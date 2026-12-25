@@ -1,0 +1,40 @@
+test_atomic_rejection (test_settle.SettlementTests.test_atomic_rejection) ... ok
+test_balancing_errors_are_visible (test_settle.SettlementTests.test_balancing_errors_are_visible) ... ok
+test_concurrent_review (test_settle.SettlementTests.test_concurrent_review) ... ok
+test_invalid_precision_and_currency (test_settle.SettlementTests.test_invalid_precision_and_currency) ... ok
+test_parallel_import (test_settle.SettlementTests.test_parallel_import) ... ok
+test_reordered_import_preserves_reviews (test_settle.SettlementTests.test_reordered_import_preserves_reviews) ... ok
+test_split_and_duplicate (test_settle.SettlementTests.test_split_and_duplicate) ... ok
+test_assignment_concurrency (test_upgrade.UpgradeTests.test_assignment_concurrency) ... ok
+test_assistant_and_reports (test_upgrade.UpgradeTests.test_assistant_and_reports) ... ok
+test_auth (test_upgrade.UpgradeTests.test_auth) ... ok
+test_configurable_tolerance (test_upgrade.UpgradeTests.test_configurable_tolerance) ... ok
+test_csv_injection (test_upgrade.UpgradeTests.test_csv_injection) ... ok
+test_http_permissions_and_exports (test_upgrade.UpgradeTests.test_http_permissions_and_exports) ... 127.0.0.1 - - [11/Dec/2026 21:39:52] "GET /api/batches HTTP/1.1" 401 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/sample HTTP/1.1" 201 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/review HTTP/1.1" 403 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/import HTTP/1.1" 201 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "GET /api/batches/48e39080059a7c70bd40d277e4ea706ca07d95d4de3f50df51b49d331acf4c39 HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "GET /api/batches/48e39080059a7c70bd40d277e4ea706ca07d95d4de3f50df51b49d331acf4c39/suggestions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "GET /api/batches/48e39080059a7c70bd40d277e4ea706ca07d95d4de3f50df51b49d331acf4c39/export?q=INV-205 HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/users HTTP/1.1" 403 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/sample HTTP/1.1" 403 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "POST /api/review HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "GET /api/batches/93319189e608b274c7561667fe32d2a9a4351455f3ade8eb05efb55d509d9ad7/report HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 21:39:52] "GET /api/batches/93319189e608b274c7561667fe32d2a9a4351455f3ade8eb05efb55d509d9ad7/export HTTP/1.1" 200 -
+ok
+test_invalid_date (test_upgrade.UpgradeTests.test_invalid_date) ... ok
+test_legacy_backfill (test_upgrade.UpgradeTests.test_legacy_backfill) ... ok
+test_metrics (test_upgrade.UpgradeTests.test_metrics) ... ok
+test_optional_ml (test_upgrade.UpgradeTests.test_optional_ml) ... ok
+test_review_keeps_balance (test_upgrade.UpgradeTests.test_review_keeps_balance) ... ok
+test_risk_explanations (test_upgrade.UpgradeTests.test_risk_explanations) ... ok
+test_suggestions_and_date_policy (test_upgrade.UpgradeTests.test_suggestions_and_date_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 2.952s
+
+OK

@@ -1,0 +1,34 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "AMD EPYC 9V74 80-Core Processor (host-reported model; allocated cores may differ)",
+  "scope": "parse, reconcile, retain normalized sources, commit; excludes network/UI and detail read",
+  "workloads": [
+    {
+      "orders": 10000,
+      "settlements": 10000,
+      "trials_seconds": [
+        0.2146,
+        0.1731,
+        0.1756,
+        0.1699,
+        0.1735
+      ],
+      "median_seconds": 0.1735,
+      "verified_open_cases": 100
+    },
+    {
+      "orders": 100000,
+      "settlements": 100000,
+      "trials_seconds": [
+        1.9176,
+        2.0407,
+        2.0168,
+        2.077,
+        2.0808
+      ],
+      "median_seconds": 2.0407,
+      "verified_open_cases": 1000
+    }
+  ]
+}

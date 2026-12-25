@@ -1,0 +1,15 @@
+{
+  "python": "3.10.11",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "orders": 10000,
+  "settlements": 10000,
+  "trials_seconds": [
+    0.3071,
+    0.2993,
+    0.2997,
+    0.3572,
+    0.31
+  ],
+  "median_seconds": 0.3071,
+  "verified_open_cases": 100
+}

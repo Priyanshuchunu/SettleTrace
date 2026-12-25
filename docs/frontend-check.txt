@@ -1,0 +1,1 @@
+PASS: frontend DOM contracts, live-data snapshot rendering, filtering, evidence, matching, risk and assistant handlers (mock DOM/API; no visual rendering).

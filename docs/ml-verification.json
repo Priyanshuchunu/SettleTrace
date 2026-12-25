@@ -1,0 +1,82 @@
+{
+  "available": true,
+  "message": "Unsupervised Isolation Forest, fitted to current batch. Lower score = more unusual, not a fraud probability. Showing up to 50 flagged references.",
+  "items": [
+    {
+      "reference": "ML-079",
+      "score": -0.29215,
+      "outcome": "matched"
+    },
+    {
+      "reference": "ML-037",
+      "score": -0.26198,
+      "outcome": "matched"
+    },
+    {
+      "reference": "ML-UNKNOWN",
+      "score": -0.26077,
+      "outcome": "orphan"
+    },
+    {
+      "reference": "ML-048",
+      "score": -0.25711,
+      "outcome": "matched"
+    },
+    {
+      "reference": "ML-101",
+      "score": -0.20996,
+      "outcome": "missing"
+    },
+    {
+      "reference": "ML-021",
+      "score": -0.19839,
+      "outcome": "missing"
+    },
+    {
+      "reference": "ML-055",
+      "score": -0.17423,
+      "outcome": "missing"
+    },
+    {
+      "reference": "ML-115",
+      "score": -0.1054,
+      "outcome": "overpaid"
+    },
+    {
+      "reference": "ML-092",
+      "score": -0.06762,
+      "outcome": "overpaid"
+    },
+    {
+      "reference": "ML-023",
+      "score": -0.06012,
+      "outcome": "overpaid"
+    },
+    {
+      "reference": "ML-069",
+      "score": -0.04556,
+      "outcome": "overpaid"
+    },
+    {
+      "reference": "ML-119",
+      "score": -0.0373,
+      "outcome": "underpaid"
+    },
+    {
+      "reference": "ML-046",
+      "score": -0.03259,
+      "outcome": "overpaid"
+    },
+    {
+      "reference": "ML-017",
+      "score": -0.02747,
+      "outcome": "underpaid"
+    },
+    {
+      "reference": "ML-102",
+      "score": -0.00539,
+      "outcome": "underpaid"
+    }
+  ],
+  "flagged": 15
+}
